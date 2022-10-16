@@ -8,3 +8,8 @@ The previous name for Arpara was LUCI. ([Trademark registrations](https://uspto.
 </details>
 
 LUCI started an Indiegogo campaign in 2019 for LUCI Immers headset, which is unfulfilled today (a scam, basically).
+
+Official address (according to trademark registrar):
+```
+ROOM 319, YUANCHUANG SPACE BUILDING 1106 TONGHUI RIVERSIDE, CHAOYANG DIST. BEIJING CHINA 313000
+```
