@@ -1,6 +1,6 @@
 Welcome to the arparascam wiki!
 
-# What it is all about
+# Punish Arpara scammers!
 Here we collect all the possible, publicly available info about Arpara/[LUCI](../Luci), its founders, and its scam campaigns on Kickstarter and other crowdsourcing platforms. Our task is to:
 
 1. provide enough info for search engines to destroy the scammers' reputation.
