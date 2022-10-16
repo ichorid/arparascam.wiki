@@ -7,7 +7,7 @@ Here we collect all the possible, publicly available info about Arpara/[LUCI](..
 2. provide the comprehensive info starting point for the future lawsuit
 
 # The Community
-Kickstarter backers self-organize on the [Discord server](https://discord.com/channels/1030234226165026906).
+Scammed backers self-organize on the [Discord server](https://discord.com/channels/1030234226165026906).
 
 # The Tasks
 Our immediate tasks are:
