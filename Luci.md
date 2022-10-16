@@ -13,3 +13,4 @@ Official address (according to trademark registrar):
 ```
 ROOM 319, YUANCHUANG SPACE BUILDING 1106 TONGHUI RIVERSIDE, CHAOYANG DIST. BEIJING CHINA 313000
 ```
+[GoogleMaps](https://goo.gl/maps/afV4KvuMX1bkCKN17)
